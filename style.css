@@ -1,0 +1,30 @@
+body{
+    margin:0;
+    background:rgb(16, 16, 44);
+}
+
+.text{
+    width:700px;
+    margin:40px auto;
+    background:darkblue;
+    color:white;
+    text-align:center;
+    font-size:70px;
+    font-weight:bold;
+    padding:15px;
+}
+
+.inside{
+    width:80%;
+    margin:auto;
+    border:10px solid rgb(247, 143, 143);
+    background:black;
+}
+
+.box{
+    background:aqua;
+    margin:40px;
+    padding:50px;
+    font-size:22px;
+    font-weight:bold;
+}
